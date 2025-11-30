@@ -49,7 +49,7 @@ public class CuentaBancaria {
         sc.close();
     }
 }
-
+//Clase banco
 class CuentaBanco {
 
     private String titular;
